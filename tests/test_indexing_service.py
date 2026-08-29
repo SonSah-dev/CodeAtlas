@@ -40,9 +40,9 @@ def test_indexing_service():
     )
 
     count = service.index(
-        ".", 
-        repository_id="test-repo",
-        )
+    repository_path=".",
+    repository_id="test-repo",
+)
 
     assert count > 0
     assert len(store.received_chunks) == count
